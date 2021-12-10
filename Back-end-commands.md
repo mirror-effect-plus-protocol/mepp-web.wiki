@@ -10,7 +10,7 @@
   (mepp) computer:mepp user$ python manage.py migrate
   ```
 
-3. In development environ, populate database.
+3. In development environment, populate database.
 
   ```shell
   computer:mepp user$ pipenv shell
