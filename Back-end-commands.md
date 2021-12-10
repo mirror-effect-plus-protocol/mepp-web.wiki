@@ -27,4 +27,4 @@
   (mepp) computer:mepp user$ python manage.py runserver_plus 0:8000
   ```
 
-  _Notes: a `.env` file must be created to pass environment variables to both development servers (see [.env.sample](./.env.sample))_
+  _Notes: a `.env` file must be created to pass environment variables to both development servers (see [.env.sample](https://github.com/mirror-effect-plus-protocol/mepp-web/blob/develop/.env.sample))_
